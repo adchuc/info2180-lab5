@@ -40,11 +40,6 @@ main {
     margin-bottom: 2rem;
 }
 
-#controls label{
-    font-weight: 600;
-    color: #4a5568;
-}
-
 #country {
     width: 100%;
     max-width: 400px;
@@ -87,15 +82,13 @@ button:active {
     background-color: #319795;
 } 
 
-/* Ready for Exercise 5's second button if you give it id="lookup-cities"
 #lookup-cities {
     background-color: #4299e1;
 }
 
 #lookup-cities:hover {
     background-color: #3182ce;
-}*/
-
+}
 
 #result {
     background-color: #ffffff;
