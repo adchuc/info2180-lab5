@@ -87,16 +87,16 @@ button:active {
     background-color: #319795;
 } 
 
-/* Ready for Exercise 5's second button if you give it id="lookup-cities" */
+/* Ready for Exercise 5's second button if you give it id="lookup-cities"
 #lookup-cities {
     background-color: #4299e1;
 }
 
 #lookup-cities:hover {
     background-color: #3182ce;
-}
+}*/
 
-/* Results Area (List for Ex 3 & Table for Ex 4/5)
+
 #result {
     background-color: #ffffff;
     border-radius: 8px;
@@ -118,7 +118,6 @@ button:active {
     border-bottom: none;
 }
 
-Table Styling (Exercises 4 & 5) 
 table {
     width: 100%;
     border-collapse: collapse;
@@ -143,4 +142,4 @@ tr:nth-child(even) {
 
 tr:hover {
     background-color: #edf2f7;
-} */
+} 
